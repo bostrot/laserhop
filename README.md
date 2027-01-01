@@ -102,6 +102,9 @@ curl -fsSL https://raw.githubusercontent.com/bostrot/laserhop/main/install.sh | 
 
 [docs/details.md](docs/details.md) covers the config file, HTTP endpoints, troubleshooting, how it works inside, and building from source.
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 ## Licence
 
 [MIT](LICENSE)
